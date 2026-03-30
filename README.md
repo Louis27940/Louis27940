@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Bonjour !
 
-<!--
-**Louis27940/Louis27940** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je suis un étudiant en 2ème année d'informatique à Supinfo Caen. Bien que je possède des compétences en développement, je me passionne davantage pour le **réseau**.
 
-Here are some ideas to get you started:
+### 💻 Stack Technique
+* **Langages principaux :** Python, C, C++, Java
+* **Affinité :** Architecture et administration réseau
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌍 Centres d'intérêt
+Quand je ne suis pas en train de configurer une machine ou de coder, je me passionne pour :
+* 🎮 Les jeux vidéo
+* 🏛️ L'histoire
+* 🔬 Les sciences
